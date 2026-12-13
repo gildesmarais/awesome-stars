@@ -1695,6 +1695,7 @@
 
 ## others 
 
+- [jcrabapple/rss-universe](https://github.com/jcrabapple/rss-universe) - 
 - [isene/pointer](https://github.com/isene/pointer) - Rust terminal file manager. Feature clone of RTFM with two-pane view, preview, and image display.
 - [openai/math](https://github.com/openai/math) - 
 - [tamnd/riemann-handbook](https://github.com/tamnd/riemann-handbook) - The Riemann Handbook: the proof of the Riemann Hypothesis in tamnd/riemann-lean, written as mathematics, as PDF and EPUB
