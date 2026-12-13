@@ -186,6 +186,7 @@
 
 ## HTML 
 
+- [jcrabapple/rss-universe](https://github.com/jcrabapple/rss-universe) - 
 - [BoschSmartHome/bosch-shc-api-docs](https://github.com/BoschSmartHome/bosch-shc-api-docs) - Bosch Smart Home Controller Local REST API
 - [Aiseam/RM38](https://github.com/Aiseam/RM38) - A web version similar to the classic Reason Studio Rebirth 338, this version is quite faithful to the original with some improvements!
 - [revivals47/hayate-app](https://github.com/revivals47/hayate-app) - Hayate - A native macOS file manager built with Rust and SwiftUI. Made in Japan.
