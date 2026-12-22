@@ -127,9 +127,9 @@
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - Go MCP server for OmniFocus via Omni Automation
 - [MobAI-App/simslim](https://github.com/MobAI-App/simslim) - Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [appleboy/drone-ssh](https://github.com/appleboy/drone-ssh) - Drone plugin for executing remote ssh commands
-- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent 
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [kungfusheep/hue](https://github.com/kungfusheep/hue) - Philips Hue MCP Server, Supports v2 API
 - [benbjohnson/litestream](https://github.com/benbjohnson/litestream) - Streaming replication for SQLite.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,
@@ -137,7 +137,7 @@
 - [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) - Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.
 - [hashicorp/packer](https://github.com/hashicorp/packer) - Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.
 - [getsops/sops](https://github.com/getsops/sops) - Simple and flexible tool for managing secrets
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [abiosoft/colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup
 - [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) - The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.
 - [hetznercloud/terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) - Terraform Hetzner Cloud provider
@@ -182,6 +182,7 @@
 
 ## HTML 
 
+- [christianreber/mitte.de](https://github.com/christianreber/mitte.de) - Wie organisieren wir Deutschland im Zeitalter der KI? Ein offenes Forschungsprojekt.
 - [jcrabapple/rss-universe](https://github.com/jcrabapple/rss-universe) - 
 - [BoschSmartHome/bosch-shc-api-docs](https://github.com/BoschSmartHome/bosch-shc-api-docs) - Bosch Smart Home Controller Local REST API
 - [Aiseam/RM38](https://github.com/Aiseam/RM38) - A web version similar to the classic Reason Studio Rebirth 338, this version is quite faithful to the original with some improvements!
@@ -429,6 +430,7 @@
 
 ## Python 
 
+- [MathiasHeinke/rechtslint](https://github.com/MathiasHeinke/rechtslint) - Deutsches Recht wie eine alte Codebasis prüfen: tote Verweise, unmögliche Daten, Altlasten, Formhürden. Maschinelle Kandidaten, kein Rechtsrat.
 - [tamnd/riemann-handbook](https://github.com/tamnd/riemann-handbook) - The Riemann Handbook: the proof of the Riemann Hypothesis in tamnd/riemann-lean, written as mathematics, as PDF and EPUB
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) - Offline knowledge AI, maps and videos for survival and rebuilding
 - [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) - Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment.
