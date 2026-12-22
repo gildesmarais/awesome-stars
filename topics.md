@@ -207,6 +207,7 @@
 - [sql](#sql)
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
+- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [support](#support)
 - [svelte](#svelte)
@@ -258,8 +259,8 @@
 
 ## agent-skills 
 
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
-- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent 
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,
@@ -269,7 +270,7 @@
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills for AI coding agents.
 - [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) - Install, update and manage AI agent skills across 45 coding agents from one CLI. Sources: marketplace, GitHub, private Git and npm.
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills
 
 ## agentic-ai 
@@ -318,7 +319,7 @@
 
 ## ai-agents 
 
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
 - [nobie-org/nobie-cli](https://github.com/nobie-org/nobie-cli) - nobie is a full Excel-compatible engine in your terminal. Pipe data in, compute formulas, style cells, query with SQL, and render to PNG or PDF. It composes with jq, awk, curl, sqlite, and the rest of
@@ -330,7 +331,7 @@
 - [nolabs-ai/nono](https://github.com/nolabs-ai/nono) - agent runtime security - zero trust, zero setup, zero latency agent sandboxing
 - [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) - Install, update and manage AI agent skills across 45 coding agents from one CLI. Sources: marketplace, GitHub, private Git and npm.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) - Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
@@ -618,7 +619,7 @@
 
 ## claude-skills 
 
-- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent 
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [Microck/ordinary-claude-skills](https://github.com/Microck/ordinary-claude-skills) - An unappealing collection of Claude Skills and resources.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
@@ -629,7 +630,7 @@
 
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [appleboy/drone-ssh](https://github.com/appleboy/drone-ssh) - Drone plugin for executing remote ssh commands
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
@@ -639,7 +640,7 @@
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader
 - [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) - Install, update and manage AI agent skills across 45 coding agents from one CLI. Sources: marketplace, GitHub, private Git and npm.
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [gildesmarais/moodbar.rs](https://github.com/gildesmarais/moodbar.rs) - Fast music visualisation: classic Amarok Moodbar plus new shiny waveforms. Bands and colors configurable. Rust crate with CLI, WASM (npm) and Native (iOS/Android) bindings. Demo on website.  🔴🔵🟢
 - [steipete/summarize](https://github.com/steipete/summarize) - Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.
 - [rvben/rumdl](https://github.com/rvben/rumdl) - Fast Markdown linter and formatter written in Rust
@@ -1063,8 +1064,8 @@
 ## go 
 
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [axllent/mailpit](https://github.com/axllent/mailpit) - An email and SMTP testing tool with API for developers
 - [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
@@ -1078,7 +1079,7 @@
 
 ## golang 
 
-- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent 
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [axllent/mailpit](https://github.com/axllent/mailpit) - An email and SMTP testing tool with API for developers
 - [sentriz/wrtag](https://github.com/sentriz/wrtag) - fast automated music tagging and organisation based on MusicBrainz
 - [schollz/croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another :crocodile: :package:
@@ -1167,8 +1168,8 @@
 
 ## homebrew 
 
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [gildesmarais/dotfiles](https://github.com/gildesmarais/dotfiles) - 🤯 Syncable configuration files and AI Skills, convenient scripts… 🎶
 
 ## html 
@@ -1435,7 +1436,7 @@
 
 - [getcmdr/cmdr](https://github.com/getcmdr/cmdr) - An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI.
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - Go MCP server for OmniFocus via Omni Automation
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [adileo/squirreldisk](https://github.com/adileo/squirreldisk) - Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, W
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
 - [incoai/splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
@@ -1443,7 +1444,7 @@
 - [0xCUB3/wBlock](https://github.com/0xCUB3/wBlock) - Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.
 - [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
 - [mikekazakov/nimble-commander](https://github.com/mikekazakov/nimble-commander) - Nimble Commander - dual-pane file manager for Mac
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [abiosoft/colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup
 - [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) - RSS reader for macOS and iOS.
 - [SAP/macOS-enterprise-privileges](https://github.com/SAP/macOS-enterprise-privileges) - This application gives Mac users in enterprise environments control over the administration of their machines by elevating their access level to administrator privileges on macOS. Users can set a time
@@ -1705,6 +1706,8 @@
 
 ## others 
 
+- [christianreber/mitte.de](https://github.com/christianreber/mitte.de) - Wie organisieren wir Deutschland im Zeitalter der KI? Ein offenes Forschungsprojekt.
+- [MathiasHeinke/rechtslint](https://github.com/MathiasHeinke/rechtslint) - Deutsches Recht wie eine alte Codebasis prüfen: tote Verweise, unmögliche Daten, Altlasten, Formhürden. Maschinelle Kandidaten, kein Rechtsrat.
 - [jonaraphael/csv](https://github.com/jonaraphael/csv) - Seamlessly Display and Edit CSVs in Visual Studio Code
 - [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast's modifications to the LAME MP3 encoder
 - [y-yagi/uri-whatwg_parser](https://github.com/y-yagi/uri-whatwg_parser) - 
@@ -2110,10 +2113,10 @@
 ## productivity 
 
 - [insin/control-panel-for-twitter](https://github.com/insin/control-panel-for-twitter) - Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile
-- [BRO3886/ical](https://github.com/BRO3886/ical) - Fast macOS Calendar CLI in Go — EventKit via cgo, natural language dates, recurrence, ICS import/export, and AI agent skills
+- [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [BRO3886/rem](https://github.com/BRO3886/rem) - Fast macOS Reminders CLI in Go — EventKit via cgo, natural language dates, JSON/CSV export, and AI agent skills
+- [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [remvze/nothing](https://github.com/remvze/nothing) - Simply do nothing and just be.
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams
 - [xwmx/nb](https://github.com/xwmx/nb) - CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pandoc conversion, + more, in a single portable script.
@@ -2590,6 +2593,12 @@
 - [yourselfhosted/slash](https://github.com/yourselfhosted/slash) - An open source, self-hosted platform for sharing and managing your most frequently used links. Easily create customizable, human-readable shortcuts to streamline your link management.
 - [tursodatabase/libsql](https://github.com/tursodatabase/libsql) - libSQL is a fork of SQLite that is both Open Source, and Open Contributions.
 - [nocodb/nocodb](https://github.com/nocodb/nocodb) - 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
+
+## static-site-generator 
+
+- [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.
+- [exaroth/liveboat](https://github.com/exaroth/liveboat) - Generate static pages from RSS urls
+- [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) - GitHub Actions for GitHub Pages 🚀 Deploy static files and publish your site easily. Static-Site-Generators-friendly.
 
 ## statistics 
 
