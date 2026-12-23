@@ -591,6 +591,7 @@
 
 ## claude 
 
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
 - [HelloThisIsFlo/omnifocus-operator](https://github.com/HelloThisIsFlo/omnifocus-operator) - An MCP server that exposes OmniFocus to AI agents via the Model Context Protocol (MCP).
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -1064,6 +1065,7 @@
 ## go 
 
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [BRO3886/rem](https://github.com/BRO3886/rem) - Apple Reminders CLI for macOS, written in Go: native tags, subtasks, flags, shared lists, natural-language dates, JSON/CSV export, and AI agent skills. Sub-200ms reads and writes via EventKit.
 - [axllent/mailpit](https://github.com/axllent/mailpit) - An email and SMTP testing tool with API for developers
@@ -1079,6 +1081,7 @@
 
 ## golang 
 
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [axllent/mailpit](https://github.com/axllent/mailpit) - An email and SMTP testing tool with API for developers
 - [sentriz/wrtag](https://github.com/sentriz/wrtag) - fast automated music tagging and organisation based on MusicBrainz
@@ -1435,7 +1438,7 @@
 ## macos 
 
 - [getcmdr/cmdr](https://github.com/getcmdr/cmdr) - An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI.
-- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - Go MCP server for OmniFocus via Omni Automation
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [adileo/squirreldisk](https://github.com/adileo/squirreldisk) - Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, W
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
@@ -1505,7 +1508,7 @@
 
 ## mcp 
 
-- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - Go MCP server for OmniFocus via Omni Automation
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [HelloThisIsFlo/omnifocus-operator](https://github.com/HelloThisIsFlo/omnifocus-operator) - An MCP server that exposes OmniFocus to AI agents via the Model Context Protocol (MCP).
@@ -1521,6 +1524,7 @@
 
 ## mcp-server 
 
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [madhan-g-p/DevDocs-MCP](https://github.com/madhan-g-p/DevDocs-MCP) - Documentation Authority for AI Agents based upon Devdocs
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa
@@ -2113,6 +2117,7 @@
 ## productivity 
 
 - [insin/control-panel-for-twitter](https://github.com/insin/control-panel-for-twitter) - Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
@@ -2709,6 +2714,7 @@
 ## typescript 
 
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [stryker-mutator/stryker-js](https://github.com/stryker-mutator/stryker-js) - Mutation testing for JavaScript and friends
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
