@@ -125,7 +125,7 @@
 ## Go 
 
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
-- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - Go MCP server for OmniFocus via Omni Automation
+- [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [MobAI-App/simslim](https://github.com/MobAI-App/simslim) - Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need
 - [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
 - [appleboy/drone-ssh](https://github.com/appleboy/drone-ssh) - Drone plugin for executing remote ssh commands
