@@ -713,6 +713,7 @@
 
 ## Rust 
 
+- [Shopify/rubydex](https://github.com/Shopify/rubydex) - A high-performance static analysis toolkit for Ruby
 - [getcmdr/cmdr](https://github.com/getcmdr/cmdr) - An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI.
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails
