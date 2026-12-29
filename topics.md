@@ -1124,6 +1124,7 @@
 
 ## hacktoberfest 
 
+- [skryukov/uri-idna](https://github.com/skryukov/uri-idna) - A IDNA2008, UTS46 and Punycode implementation in pure Ruby
 - [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) - Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment.
 - [Tecnativa/docker-socket-proxy](https://github.com/Tecnativa/docker-socket-proxy) - Proxy over your Docker socket to restrict which requests it accepts
 - [stryker-mutator/stryker-js](https://github.com/stryker-mutator/stryker-js) - Mutation testing for JavaScript and friends
@@ -1711,6 +1712,7 @@
 
 ## others 
 
+- [CPJKU/beat_this](https://github.com/CPJKU/beat_this) - Accurate and general beat tracker
 - [christianreber/mitte.de](https://github.com/christianreber/mitte.de) - Wie organisieren wir Deutschland im Zeitalter der KI? Ein offenes Forschungsprojekt.
 - [MathiasHeinke/rechtslint](https://github.com/MathiasHeinke/rechtslint) - Deutsches Recht wie eine alte Codebasis prüfen: tote Verweise, unmögliche Daten, Altlasten, Formhürden. Maschinelle Kandidaten, kein Rechtsrat.
 - [jonaraphael/csv](https://github.com/jonaraphael/csv) - Seamlessly Display and Edit CSVs in Visual Studio Code
@@ -2316,6 +2318,7 @@
 
 ## ruby 
 
+- [skryukov/uri-idna](https://github.com/skryukov/uri-idna) - A IDNA2008, UTS46 and Punycode implementation in pure Ruby
 - [Shopify/rubydex](https://github.com/Shopify/rubydex) - A high-performance static analysis toolkit for Ruby
 - [Qqwy/ruby-prop_check](https://github.com/Qqwy/ruby-prop_check) - Property Testing library in Ruby
 - [socketry/falcon](https://github.com/socketry/falcon) - A high-performance web server for Ruby, supporting HTTP/1, HTTP/2 and TLS.
