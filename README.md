@@ -430,6 +430,7 @@
 
 ## Python 
 
+- [CPJKU/beat_this](https://github.com/CPJKU/beat_this) - Accurate and general beat tracker
 - [MathiasHeinke/rechtslint](https://github.com/MathiasHeinke/rechtslint) - Deutsches Recht wie eine alte Codebasis prüfen: tote Verweise, unmögliche Daten, Altlasten, Formhürden. Maschinelle Kandidaten, kein Rechtsrat.
 - [tamnd/riemann-handbook](https://github.com/tamnd/riemann-handbook) - The Riemann Handbook: the proof of the Riemann Hypothesis in tamnd/riemann-lean, written as mathematics, as PDF and EPUB
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) - Offline knowledge AI, maps and videos for survival and rebuilding
@@ -506,6 +507,7 @@
 
 ## Ruby 
 
+- [skryukov/uri-idna](https://github.com/skryukov/uri-idna) - A IDNA2008, UTS46 and Punycode implementation in pure Ruby
 - [y-yagi/uri-whatwg_parser](https://github.com/y-yagi/uri-whatwg_parser) - 
 - [Qqwy/ruby-prop_check](https://github.com/Qqwy/ruby-prop_check) - Property Testing library in Ruby
 - [davidteren/mutineer](https://github.com/davidteren/mutineer) - Mutineer - a clean-room mutation-testing tool for Ruby. Prism + stdlib only, zero runtime deps.
