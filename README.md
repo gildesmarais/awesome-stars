@@ -124,6 +124,7 @@
 
 ## Go 
 
+- [tamnd/x-cli](https://github.com/tamnd/x-cli) - Read X (Twitter) tweets, profiles, timelines, threads, and search results into JSONL, no API key needed
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [MobAI-App/simslim](https://github.com/MobAI-App/simslim) - Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need
@@ -715,6 +716,7 @@
 
 ## Rust 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
 - [Shopify/rubydex](https://github.com/Shopify/rubydex) - A high-performance static analysis toolkit for Ruby
 - [getcmdr/cmdr](https://github.com/getcmdr/cmdr) - An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI.
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
@@ -874,6 +876,7 @@
 
 ## Swift 
 
+- [christianreber/LVLY](https://github.com/christianreber/LVLY) - A free photo and video viewer for iPhone and Mac with on-device cleanup suggestions and seven film-inspired filters.
 - [felix-schindler/tanuki-for-gitlab](https://github.com/felix-schindler/tanuki-for-gitlab) - GitLab Client for iOS, written in SwiftUI
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
