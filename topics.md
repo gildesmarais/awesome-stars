@@ -630,6 +630,8 @@
 
 ## cli 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
+- [tamnd/x-cli](https://github.com/tamnd/x-cli) - Read X (Twitter) tweets, profiles, timelines, threads, and search results into JSONL, no API key needed
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) - A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit.
 - [BRO3886/ical](https://github.com/BRO3886/ical) - Apple Calendar CLI for macOS, written in Go: works with any calendar synced to your Mac (iCloud, Google, Exchange), natural-language dates, recurrence, invites and RSVP, ICS import/export, and AI agen
@@ -864,6 +866,7 @@
 
 ## developer-tools 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
@@ -1082,6 +1085,7 @@
 
 ## golang 
 
+- [tamnd/x-cli](https://github.com/tamnd/x-cli) - Read X (Twitter) tweets, profiles, timelines, threads, and search results into JSONL, no API key needed
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connec
 - [axllent/mailpit](https://github.com/axllent/mailpit) - An email and SMTP testing tool with API for developers
@@ -1510,6 +1514,7 @@
 
 ## mcp 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [omarshahine/HomeClaw](https://github.com/omarshahine/HomeClaw) - HomeKit smart home control via MCP — lights, locks, thermostats, and scenes for Claude Desktop, Claude Code, and OpenClaw
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1526,6 +1531,7 @@
 
 ## mcp-server 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
 - [gildesmarais/omnifocus-mcp](https://github.com/gildesmarais/omnifocus-mcp) - 📥 MCP server for OmniFocus via Omni Automation, in Go & TypeScript
 - [madhan-g-p/DevDocs-MCP](https://github.com/madhan-g-p/DevDocs-MCP) - Documentation Authority for AI Agents based upon Devdocs
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
@@ -1708,10 +1714,12 @@
 
 ## osint 
 
+- [tamnd/x-cli](https://github.com/tamnd/x-cli) - Read X (Twitter) tweets, profiles, timelines, threads, and search results into JSONL, no API key needed
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 ## others 
 
+- [christianreber/LVLY](https://github.com/christianreber/LVLY) - A free photo and video viewer for iPhone and Mac with on-device cleanup suggestions and seven film-inspired filters.
 - [CPJKU/beat_this](https://github.com/CPJKU/beat_this) - Accurate and general beat tracker
 - [christianreber/mitte.de](https://github.com/christianreber/mitte.de) - Wie organisieren wir Deutschland im Zeitalter der KI? Ein offenes Forschungsprojekt.
 - [MathiasHeinke/rechtslint](https://github.com/MathiasHeinke/rechtslint) - Deutsches Recht wie eine alte Codebasis prüfen: tote Verweise, unmögliche Daten, Altlasten, Formhürden. Maschinelle Kandidaten, kein Rechtsrat.
@@ -2423,6 +2431,7 @@
 
 ## rust 
 
+- [brettdavies/agentnative-cli](https://github.com/brettdavies/agentnative-cli) - Audits websites and CLIs for AI agent readiness from your own machine: llms.txt, Markdown, MCP server and WebMCP checks matching anc.dev, for public, localhost and private sites; behavioral probes of 
 - [getcmdr/cmdr](https://github.com/getcmdr/cmdr) - An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI.
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails
 - [adileo/squirreldisk](https://github.com/adileo/squirreldisk) - Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, W
@@ -2714,6 +2723,7 @@
 
 ## twitter 
 
+- [tamnd/x-cli](https://github.com/tamnd/x-cli) - Read X (Twitter) tweets, profiles, timelines, threads, and search results into JSONL, no API key needed
 - [insin/control-panel-for-twitter](https://github.com/insin/control-panel-for-twitter) - Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile
 - [libredirect/browser_extension](https://github.com/libredirect/browser_extension) - A browser extension that redirects popular sites to alternative privacy friendly frontends
 
